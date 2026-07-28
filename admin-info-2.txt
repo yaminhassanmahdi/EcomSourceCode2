@@ -1,0 +1,3 @@
+admin url: yourdomain/admin
+user: admin
+password: Ni@081443
